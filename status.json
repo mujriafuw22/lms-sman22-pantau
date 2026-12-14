@@ -1,7 +1,5 @@
 {
-  "status": "down",
-  "sejak": "2026-12-14T14:00:38+08:00",
-  "alasan": "URLError: <urlopen error [Errno -5] No address associated with hostname>",
-  "diingatkan": "2026-12-14T14:00:38+08:00",
-  "ditulis": "2026-12-14T14:00:38+08:00"
+  "status": "up",
+  "sejak": "2026-12-14T14:15:31+08:00",
+  "ditulis": "2026-12-14T14:15:31+08:00"
 }
