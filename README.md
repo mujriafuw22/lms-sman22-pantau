@@ -1,6 +1,6 @@
 # Pemantau Learning Management System SMA Negeri 22 Makassar
 
-GitHub Actions membuka https://lms-sman22mks.my.id/masuk/ setiap sekitar 5 menit dari luar jaringan sekolah.
+GitHub Actions membuka https://lms.sman22makassar.sch.id/masuk/ setiap sekitar 5 menit dari luar jaringan sekolah.
 Jadwal bawaan GitHub sering molor berjam-jam, jadi workflow dipicu cron-job.org setiap 5 menit
 (panggilan `workflow_dispatch` memakai token GitHub khusus repositori ini, disimpan hanya di cron-job.org).
 Jika gagal 3 kali berturut-turut, bot Telegram mengirim pesan "TIDAK BISA DIAKSES" beserta perkiraan penyebabnya.

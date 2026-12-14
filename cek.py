@@ -17,7 +17,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-URL = os.environ.get("URL_LMS", "https://lms-sman22mks.my.id/masuk/")
+URL = os.environ.get("URL_LMS", "https://lms.sman22makassar.sch.id/masuk/")
 BERKAS = os.environ.get("BERKAS_STATUS", "status.json")
 WITA = dt.timezone(dt.timedelta(hours=8), "WITA")
 PERCOBAAN = 3                                   # dianggap mati setelah 3 kali gagal berturut-turut
@@ -52,7 +52,7 @@ def cek():
 
 def jelaskan(alasan):
     if "1033" in alasan or "HTTP 530" in alasan:
-        return ("Cloudflare tidak tersambung ke server sekolah. Kemungkinan komputer atau VM mati, "
+        return ("Cloudflare tidak tersambung ke server sekolah. Kemungkinan komputer server mati, "
                 "internet sekolah putus, atau layanan tunnel (cloudflared) berhenti.")
     if "HTTP 502" in alasan or "HTTP 503" in alasan:
         return "Server menyala, tetapi layanan LMS (lms.service) berhenti atau sedang dimulai ulang."
